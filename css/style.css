@@ -90,7 +90,7 @@ header img {
     width: 13px;
     height: 8px;
     margin-left: 10px;
-    background-image: url('./assets/icons/arrow-down.svg');
+    background-image: url('./../assets/icons/arrow-down.svg');
     background-position: center;
 }
 
@@ -121,7 +121,7 @@ main {
     height: 200px;
     margin: 0 auto;
     margin-bottom: 50px;
-    background-image: url('./assets/imgs/bitcoin.svg');
+    background-image: url('./../assets/imgs/bitcoin.svg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -232,7 +232,7 @@ main {
     width: 15px;
     height: 15px;
     margin-left: 10px;
-    background-image: url('./assets/icons/trending-down.svg');
+    background-image: url('./../assets/icons/trending-down.svg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -243,7 +243,7 @@ main {
     width: 15px;
     height: 15px;
     margin-left: 10px;
-    background-image: url('./assets/icons/trending-up.svg');
+    background-image: url('./../assets/icons/trending-up.svg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -287,7 +287,7 @@ main {
     height: 25px;
     top: -10px;
     left: calc(50% - 20px);
-    background-image: url('./assets/icons/batata.svg');
+    background-image: url('./../assets/icons/batata.svg');
 }
 
 .product-detail--title {
@@ -338,19 +338,19 @@ main {
 }
 
 .product-detail--card .clock {
-    background-image: url('./assets/icons/clock.svg');
+    background-image: url('./../assets/icons/clock.svg');
 }
 
 .product-detail--card .eye {
-    background-image: url('./assets/icons/eye.svg');
+    background-image: url('./../assets/icons/eye.svg');
 }
 
 .product-detail--card .dollar-sign {
-    background-image: url('./assets/icons/dollar-sign.svg');
+    background-image: url('./../assets/icons/dollar-sign.svg');
 }
 
 .product-detail--card .check-circle {
-    background-image: url('./assets/icons/check-circle.svg');
+    background-image: url('./../assets/icons/check-circle.svg');
 }
 
 .product--card-title {
@@ -372,7 +372,7 @@ main {
     width: 100%;
     min-width: 320px;
     height: 70vh;
-    background-image: url('./assets/imgs/bitcoinbaby.svg');
+    background-image: url('./../assets/imgs/bitcoinbaby.svg');
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -513,7 +513,7 @@ main {
     display: inline-block;
     width: 20px;
     height: 20px;
-    background-image: url('./assets/icons/orange-arrow-right.svg');
+    background-image: url('./../assets/icons/orange-arrow-right.svg');
     vertical-align: text-bottom;
 }
 
