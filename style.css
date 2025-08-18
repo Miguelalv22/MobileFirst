@@ -1,11 +1,11 @@
 :root {
     --bitcoin-orange: #f7931a;
     --soft-orange: #ffe9d5;
-    --secondary-blue: #1a9af7;
+    --secondary-blue: #0878C9;
     --soft-blue: #e7f5ff;
     --warm-black: #282623;
     --black: #201e1c;
-    --grey: #bababa;
+    --grey: #595959;
     --off-white: #faf8f7;
     --just-white: #fff;
 }
@@ -140,7 +140,7 @@ main {
     font-size: 1.4rem;
     font-weight: 500;
     line-height: 1.6rem;
-    color: #757575;
+    color: var(--grey);
 }
 
 .main-tables-container {
@@ -224,7 +224,7 @@ main {
     font-size: 1.4rem;
     font-weight: normal;
     line-height: 1.7rem;
-    color: #757575;
+    color: var(--grey);
 }
 
 .currency-table--container .down {
@@ -312,7 +312,7 @@ main {
     font-size: 1.4rem;
     font-weight: 500;
     line-height: 1.8rem;
-    color: #808080;
+    color: #ABABAB;
 }
 
 .product-detail--card {
@@ -365,7 +365,7 @@ main {
     font-size: 1.4rem;
     font-weight: 500;
     line-height: 1.8rem;
-    color: #808080;
+    color: #B3B3B3;
 }
 
 .bitcoin-img-container {
@@ -415,7 +415,7 @@ main {
     font-size: 1.4rem;
     font-weight: 500;
     line-height: 1.8rem;
-    color: #757575;
+    color: var(--grey);
 }
 
 .plans-container--slider {
@@ -492,7 +492,7 @@ main {
 
 .plan-card--saving {
     font-size: 1.2rem;
-    color: #757575;
+    color: var(--grey);
 }
 
 .plan-card--ca {
@@ -532,9 +532,8 @@ footer section {
 }
 
 footer .left ul {
-    font-size: 1.4rem;
+    font-size: 2rem;
     font-weight: 500;
-    line-height: 1.8rem;
     list-style: none;
 }
 
